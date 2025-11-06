@@ -1,3 +1,12 @@
+#RESULTS React App
+GET
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/5bc27f30-3118-4fb3-af67-faea2c4e8108" />
+POST
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/e8a20afb-e95a-4b2e-adcc-3c42f91656c7" />
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/4e96cf6d-1d47-4e85-a593-7b150a7f65ba" />
+
+
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
